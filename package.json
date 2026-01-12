@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "author": "Niklas Gund",
   "main": "dist/electron/main/main.js",
+  "license": "UNLICENSED",
   "scripts": {
     "vite:dev": "vite",
     "vite:build": "vue-tsc --noEmit && vite build",
