@@ -60,6 +60,11 @@ export default class DYSStore {
     localStorage.setItem("active", JSON.stringify(this.activeTodos.value));
     localStorage.setItem("archived", JSON.stringify(this.archivedTodos.value));
   }
+
+  static toggleItem(item: TodoItem) {
+    item.done = !item.done;
+    this.saveData();
+  }
 }
 
 export type TodoItem = {
